@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en"> 
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about Milito-Diplomatic Sports Hub 2025, founded by H.E. Ambassador Godwin George Umo OON. A dynamic sports and social club developing youth and community in Akwa Ibom, Nigeria.">
+    <title>About Us | Milito-Diplomatic Sports Hub 2025, Founded by Amb. Godwin George Umo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
+    <link rel="stylesheet" href="Mildiplo.css">
+</head>
+<main>
+<button id="scrollTopBtn" title="Go to top">
+  <i class="fa fa-arrow-up"></i>
+</button>
+    <section class="sub-headerz">
+        <nav>
+            <div class="Logo">
+                 <a href="index.html"><img src="mil-logo.jpg"></a>
+            </div>
+            <div class="nav-links" id="navLinks">
+                <i class="fa fa-times" onclick="hideMenu()"></i>
+            <ul>
+                <li><a href="index.html">HOME</a></li>
+                <li><a href="Sections.html">SECTIONS</a></li>
+                <li><a href="Gallery.html">GALLERY</a></li>
+                <li><a href="Contact.html">CONTACT</a></li>
+                <li><a href="Paystack.html">MEMBERSHIP PAYMENT</a></li>
+                <li><a href="https://members.mildiplosports.in/membership">REGISTER FOR MEMBERSHIP</a></li>
+            </ul>
+            </div>
+          <i class="fa fa-bars" onclick="showMenu()"></i>
+        </nav>
+       <h1>About Us</h1>
+    </section>
+
+
+    <section class="about-us">
+        <div class="row">
+            <div class="about-col">
+                <h1>Inspiring Healthy Living Through Sports</h1>
+                <p>At our sports hub, we are committed to nurturing young talents and creating opportunities for children to train, grow, and compete at national and international levels. We provide a supportive environment that encourages discipline, teamwork, and positive values, helping them avoid negative influences while pursuing professional athletic careers.</p>
+                <p>Our commitment extends beyond youth development—we also design programmes that help elderly members of our community stay fit, active, and healthy. Guided by the timeless principle mens sana in corpore sano (“a healthy mind in a healthy body”), we promote physical vitality and mental well-being, ensuring that sports and fitness remain a lifelong journey for all ages.</p>
+                <a href="index.html" class="hero-btn blue-btn">EXPLORE NOW</a>
+            </div>
+            <div class="about-col">
+                <img src="View.jpg">
+            </div>
+        </div>
+    </section>
+
+ 
+
+    <section class="footer">
+       <div class="Quick">
+        <h2>QUICK CONTACT</h2>
+        <P>Adress: N0. 10 Abak 10 Road, Manta, Abak, Akwa Ibom State,Nigeria.</P>
+        <p>Phone: (+234)09126641663</p>
+        <h4><a href="mailto:mildiplosports25@gmail.com">mildiplosports25@gmail.com</a></h4>
+        </div> 
+           <h3><a href="Mildiplosports.html">Milito-Diplomatic Sports Hub 2025</a>  ©2026. All rights reserved.</h3>
+    </section>
+
+   
+    <script>
+        var navLinks=document.getElementById("navLinks");
+        function showMenu(){
+            navLinks.style.right="0"
+        }
+        function hideMenu(){
+            navLinks.style.right="-200px"
+        }
+    </script>
+
+     <script>
+  const scrollBtn = document.getElementById("scrollTopBtn");
+
+  window.onscroll = function() {
+    if (document.body.scrollTop > 200 || document.documentElement.scrollTop > 200) {
+      scrollBtn.classList.add("show"); 
+    } else {
+      scrollBtn.classList.remove("show"); 
+    }
+  };
+
+  scrollBtn.onclick = function() {
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+</script>
+
+</main>
+</html>
